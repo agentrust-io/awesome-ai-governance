@@ -136,6 +136,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 
 - [AEGIS by 100monkeys.ai](https://github.com/100monkeys-ai/aegis-orchestrator) - Self-hosted, AGPL-3.0 agent orchestrator, in beta, that enforces manifest-declared network and filesystem policy in the orchestrator, runs agents in isolated runtimes, and verifies tool calls end to end with the SEAL protocol.
 - [AgentScope](https://github.com/modelscope/agentscope) - Multi-agent platform with fault tolerance, agent-level monitoring, and configurable message validation.
+- [Ailoy](https://github.com/brekkylab/ailoy) - Apache-2.0 agent SDK that can run an agent inside a virtx microVM sandbox: when a sandbox is supplied through `.sandbox(sandbox)`, the agent's shell and file tools run in their own Linux microVM, isolated from the host by a hypervisor, and the sandbox's outbound networking can be disabled.
 - [AutoGen](https://github.com/microsoft/autogen) - Multi-agent conversation framework with human oversight, code execution sandboxing, and conversation policies.
 - [CorvinOS](https://github.com/CorvinLabs/CorvinOS) - Self-hosted agentic OS connecting local and cloud models to Discord, Telegram, WhatsApp, Slack, and Email, with a fail-closed GDPR consent gate, hash-chained audit log, and bot-disclosure controls. Python, Apache-2.0.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Multi-agent orchestration with role-based agents, task delegation, and configurable guardrails.
