@@ -124,6 +124,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 
 - [ai-evaluation](https://github.com/future-agi/ai-evaluation) - Open-source LLM evaluation framework with 50+ metrics, LLM-as-Judge, and guardrail scanners (jailbreak, PII, injection).
 - [Arthur Shield](https://www.arthur.ai/product/shield) - Firewall for LLMs that detects hallucinations, toxicity, PII leakage, and prompt injection in real time.
+- [Aurora-Lens](https://github.com/milarien/aurora-lens-public) - Deterministic runtime layer between model and consequence that admits, refuses, or holds output unresolved on the basis of epistemic warrant rather than content policy, with a forensic audit record.
 - [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) - Pre-tool hooks for Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor and other coding agents that match the shell command text against a fixed set of known destructive patterns (recursive deletes through an empty variable or into a drive root, link-following deletes, `rm -rf .git`, broad `pkill`) and deny them with a safer form. Not a sandbox: it does not see deletes inside scripts the agent runs.
 - [Excellent](https://www.excellent.so/) - macOS app for reviewing local coding-agent activity, with free manual scans and optional Pro checks for selected actions in supported agents.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Framework for structural, type, and quality guarantees on LLM outputs. Guardrails Hub provides community validators.
