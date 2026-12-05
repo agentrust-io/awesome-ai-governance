@@ -122,7 +122,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 
 *Filters that check what goes into and comes out of a language model (LLM): unsafe content, leaked personal data, and prompt injection, which is text written to hijack the model's instructions.*
 
-- [AgentKeyRoute](https://agentkeyroute.com) - AI governance gateway for coding agents, apps and agents: per-key policy, PII/PHI redaction, guardrail models, routing by data sensitivity, budgets and a tamper-evident audit log. Runs in the cloud or fully air-gapped; free plan available.
+- [AgentKeyRoute](https://agentkeyroute.com) - AI governance gateway that sits between coding agents or apps and model providers: per-key policy, PII/PHI redaction, guardrail models, routing by data sensitivity, budgets and a tamper-evident audit log. Free cloud plan; on-premises and air-gapped deployment on the Enterprise plan.
 - [ai-evaluation](https://github.com/future-agi/ai-evaluation) - Open-source LLM evaluation framework with 50+ metrics, LLM-as-Judge, and guardrail scanners (jailbreak, PII, injection).
 - [Arthur Shield](https://www.arthur.ai/product/shield) - Firewall for LLMs that detects hallucinations, toxicity, PII leakage, and prompt injection in real time.
 - [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) - Pre-tool hooks for Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor and other coding agents that match the shell command text against a fixed set of known destructive patterns (recursive deletes through an empty variable or into a drive root, link-following deletes, `rm -rf .git`, broad `pkill`) and deny them with a safer form. Not a sandbox: it does not see deletes inside scripts the agent runs.
