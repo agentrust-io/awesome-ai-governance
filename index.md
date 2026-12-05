@@ -120,6 +120,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 
 *Filters that check what goes into and comes out of a language model (LLM): unsafe content, leaked personal data, and prompt injection, which is text written to hijack the model's instructions.*
 
+- [AgentKeyRoute](https://agentkeyroute.com) - AI governance gateway that sits between coding agents or apps and model providers: per-key policy, PII/PHI redaction, guardrail models, routing by data sensitivity, budgets and a tamper-evident audit log. Free cloud plan; on-premises and air-gapped deployment on the Enterprise plan.
 - [ai-evaluation](https://github.com/future-agi/ai-evaluation) - Open-source LLM evaluation framework with 50+ metrics, LLM-as-Judge, and guardrail scanners (jailbreak, PII, injection).
 - [Arthur Shield](https://www.arthur.ai/product/shield) - Firewall for LLMs that detects hallucinations, toxicity, PII leakage, and prompt injection in real time.
 - [Aurora-Lens](https://github.com/milarien/aurora-lens-public) - Deterministic runtime layer between model and consequence that admits, refuses, or holds output unresolved based on epistemic warrant, going beyond conventional content filtering, and produces a forensic audit record.
