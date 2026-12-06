@@ -210,6 +210,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) - Evaluation layer for task prompts that records each attempt for verification: every candidate runs in a private fresh-repository workspace behind an initial workspace receipt plus a deterministic post-execution manifest covering Git HEAD/tree/refs/index/status and every worktree file; recovery reuses hash-verified terminals, and retained state is rejected unless the complete chain from state, plan, and attempt through receipt, manifest, terminal, and evidence forms one exact linkage. Deterministic and LLM-judge evaluations append immutable records with evidence and evaluator provenance hashes; running a plan grants no production or external authority. MIT; CLI `yylo-benchmark` (also delegated unchanged by `yy benchmark`) and library on npm as @yylo/benchmark; part of the YYLO suite alongside the YYLO CLI orchestrator.
 
 <a id="observability--monitoring"></a>
+- [aia-annex4-lite](https://github.com/pjrpjr/aia-annex4-lite) - Zero-dependency pure Python stdlib EU AI Act `(EU) 2024/1689` High-Risk Annex IV Merkle root & Article 12 tamper-evident SHA-256 event log chain verifier with Article 5 prohibited-practice gating and bilateral Ed25519 sealing.
 
 ## Observability & Monitoring
 
