@@ -61,6 +61,7 @@ Alignment evaluation, red-teaming toolkits, synthetic content provenance, and ou
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Open-source toolkit by NVIDIA for adding programmable guardrails to LLM-based conversational applications.
 - [Garak](https://github.com/leondz/garak) — Generative AI Red-teaming & Assessment Kit for probing LLMs for vulnerabilities, hallucination, and prompt injection.
 - [Inspect AI](https://github.com/UKGovBEIS/inspect_ai) — Framework created for evaluating AI safety, capabilities, and alignment in foundational models.
+- [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) — Open-source permission layer for browser-driving AI agents. Free rules settle most steps; steps that pay, send, delete, upload or accept terms wait for one-click human approval.
 
 ### Watermarking & Provenance
 
