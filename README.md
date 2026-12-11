@@ -256,6 +256,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [PyRIT](https://github.com/Azure/PyRIT) - Microsoft's Python Risk Identification Toolkit for red-teaming generative AI systems with automated attack strategies.
 - [sentinel-scan-cli](https://github.com/Ventrova/sentinel-scan-cli) - Free, open-source CLI (and MCP server) that scans MCP manifests and LLM apps for tool poisoning, prompt injection, and rug-pulls, with OWASP LLM Top 10-mapped findings.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents and MCP servers. Detects vulnerabilities in tool configurations, permissions, and data flows.
+- [StackGuard](https://github.com/oriancy/stackguard) - MIT open-core, zero-upload static AST security linter for `.cursor/mcp.json`, `claude_desktop_config.json`, n8n workflows, Docker Compose, and Caddy/Traefik (25 MIT CLI/IDE rules, 74 rules in the free offline browser checker, 49 Pro rules — including 18 MCP checks for hardcoded secrets, unpinned `npx -y`, `--allow-all`, sensitive host mounts, and tool-poisoning strings; CLI, Open VSX/VS Code extension, and offline browser scanner). Maintainer-submitted.
 - [whatileaked](https://github.com/selan-ai/whatileaked) - Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies.
 
 <a id="fairness--bias-auditing"></a>
