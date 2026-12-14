@@ -241,6 +241,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 
 *Scanners, red-teaming tools (which run simulated attacks) and frameworks for testing how AI agents and LLMs hold up against attackers.*
 
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Apache-2.0 scanner that checks AI agent and MCP server code for reliability and security misconfigurations with deterministic rules (no LLM, no code upload), then applies suggested fixes as targeted edits. Outputs JSON or SARIF and also runs as a local MCP server.
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic tests of what an AI agent actually did, reading OpenTelemetry GenAI traces, A2A AgentCards and MCP tool lists.
 - [Commit](https://getcommit.dev) - Supply chain trust scoring for npm, PyPI, Cargo, and Go packages. Scores maintainer concentration, OIDC publisher gaps, and release consistency to surface high-risk dependency patterns that vulnerability databases miss. CLI, GitHub Action, IDE hooks, REST API, and MCP server.
 - [Counterfit](https://github.com/Azure/counterfit) - Azure's tool for assessing ML model security through adversarial attacks.
@@ -258,6 +259,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [PyRIT](https://github.com/Azure/PyRIT) - Microsoft's Python Risk Identification Toolkit for red-teaming generative AI systems with automated attack strategies.
 - [sentinel-scan-cli](https://github.com/Ventrova/sentinel-scan-cli) - Free, open-source CLI (and MCP server) that scans MCP manifests and LLM apps for tool poisoning, prompt injection, and rug-pulls, with OWASP LLM Top 10-mapped findings.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents and MCP servers. Detects vulnerabilities in tool configurations, permissions, and data flows.
+- [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Apache-2.0 tool that runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell network policy from that evidence. Static analysis also flags hardcoded credentials and missing timeouts.
 - [whatileaked](https://github.com/selan-ai/whatileaked) - Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies.
 
 ## Fairness & Bias Auditing
