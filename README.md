@@ -359,6 +359,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Permission levels and approval limits for AI agents in accounting](https://agentsfinance.io/entries/guide-finance-ai-assistant-to-agent-permissions-approval-limits/) - Proposed guide for finance teams giving an AI agent ERP access: four permission levels from read-only to posting small rule-based entries, the actions that stay with named people, a checklist for raising a task's level, and a design where the agent proposes journal entries as JSON and a validator script (not the prompt) checks period, balance, allowed accounts, status and approval thresholds. Not tested on real company data. Published by Agents Finance.
 - [ISO 42001 Mandatory Documents and Records](https://standardsunlimited.com/iso-42001-mandatory-documents/) - Clause-by-clause list of the documented information an ISO/IEC 42001 AI management system needs, including AI system impact assessments and the Annex A controls that call for records. Published by Standards Unlimited.
 - [AI Agent Audit Trail Checklist: What to Log Per Run](https://ctxflow.sh/blog/ai-agent-audit-trail-checklist/) - Checklist of what to record for each agent run (identity, retrieved and delivered context, tool calls, outcomes, privacy) and what such logs cannot prove.
+- [Yople agent trace continuity exercise](https://yople.org/workflows/agent-trace-continuity) - A practice case for checking whether each reported agent completion can be traced back to the original task when a parent span is missing.
 
 <a id="talks--videos"></a>
 
