@@ -140,6 +140,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [DrDebits](https://github.com/ryanduguid/DrDebits) - Source-linked prompt guide for LLM-assisted Australian tax and BAS work, with hard stops that route prohibited conclusions to a registered practitioner and a gate command that checks drafts against an output contract and reperforms written calculations.
 - [Excellent](https://www.excellent.so/) - macOS app for reviewing local coding-agent activity, with free manual scans and optional Pro checks for selected actions in supported agents.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Framework for structural, type, and quality guarantees on LLM outputs. Guardrails Hub provides community validators.
+- [HaloGuard 2.0 by Astroware](https://huggingface.co/collections/astroware/haloguard-20) - Open-weight guard models (Apache 2.0) built on a 0.8B base model: English and 17-language output guards that score each token of a streamed reply, so an app can stop it once harm is confirmed, and an input guard.
 - [Hyperion](https://github.com/Salesforce/hyperion) - Framework for evaluating and improving robustness of LLM-based agents against adversarial attacks.
 - [Lakera Guard](https://www.lakera.ai/) - Real-time API for detecting prompt injections, data leakage, toxic content, and other LLM security threats.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Input and output scanners covering toxicity, PII, prompt injection, invisible text, and code detection.
