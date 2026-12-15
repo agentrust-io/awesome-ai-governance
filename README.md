@@ -339,6 +339,8 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 
 - [Singapore AI Governance Readiness Checklist](https://vyrwork.com/tools/singapore-ai-governance-readiness-checklist) - Free evidence-oriented planning checklist translating IMDA's 2026 agentic AI governance dimensions into 24 prompts for risk bounds, accountable ownership, lifecycle technical controls, and end-user responsibility. It is a planning aid, not a certification or compliance score.
 
+- [Australian Privacy Act APP 1.7-1.9 ADM Disclosure Checker](https://theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/) - Free browser-side checker, privacy policy clause builder, and CSV AI workflow register for Australia's Privacy Act 1988 APP 1.7-1.9 automated decision-making disclosure rules (commenced 10 December 2026), paired with a reproducible CC BY 4.0 study of 44 Australian privacy policies.
+
 - [Preventive vs. Reactive AI Agent Governance](https://penholder.ai/preventive-vs-reactive-ai-agent-governance.html) - Comparison of preventive control (gating an agent's write to a system of record behind human approval before it commits) versus reactive governance (detecting and remediating harmful actions after they have executed), and the trade-offs of each model.
 
 - [Agent Index](https://theagentindex.io) - Free, sourced directory and CC BY 4.0 open dataset (`agents.json` & `auditors.json`, DOI: `10.5281/zenodo.23604511`) of AI agents for compliance, security, and risk, plus audit firms (ISO 42001, SOC 2, ISO 27001, FedRAMP, CMMC, CERT-In), each labelled as independently checked by Agent Index or registry-listed.
