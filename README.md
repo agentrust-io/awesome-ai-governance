@@ -362,6 +362,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [ISO 42001 Mandatory Documents and Records](https://standardsunlimited.com/iso-42001-mandatory-documents/) - Clause-by-clause list of the documented information an ISO/IEC 42001 AI management system needs, including AI system impact assessments and the Annex A controls that call for records. Published by Standards Unlimited.
 - [AI Agent Audit Trail Checklist: What to Log Per Run](https://ctxflow.sh/blog/ai-agent-audit-trail-checklist/) - Checklist of what to record for each agent run (identity, retrieved and delivered context, tool calls, outcomes, privacy) and what such logs cannot prove.
 - [Yople agent trace continuity exercise](https://yople.org/workflows/agent-trace-continuity) - A practice case for checking whether each reported agent completion can be traced back to the original task when a parent span is missing.
+- [Agent write-safety checklist](https://sefra.io/resources/agent-write-checklist) - 53 questions in 10 sections to ask before an AI agent may create, change or pay for things in a system of record, each with why it matters and how to test it. CC BY 4.0, also as Markdown ([repo](https://github.com/sefragovernance/agent-write-checklist)). Maintainer-submitted.
 
 <a id="talks--videos"></a>
 
