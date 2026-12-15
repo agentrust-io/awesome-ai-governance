@@ -362,6 +362,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [ISO 42001 Mandatory Documents and Records](https://standardsunlimited.com/iso-42001-mandatory-documents/) - Clause-by-clause list of the documented information an ISO/IEC 42001 AI management system needs, including AI system impact assessments and the Annex A controls that call for records. Published by Standards Unlimited.
 - [AI Agent Audit Trail Checklist: What to Log Per Run](https://ctxflow.sh/blog/ai-agent-audit-trail-checklist/) - Checklist of what to record for each agent run (identity, retrieved and delivered context, tool calls, outcomes, privacy) and what such logs cannot prove.
 - [Yople agent trace continuity exercise](https://yople.org/workflows/agent-trace-continuity) - A practice case for checking whether each reported agent completion can be traced back to the original task when a parent span is missing.
+- [AI-Native GxP Architecture Benchmark](https://github.com/opvia/ai-native-gxp-benchmark) - Open rubric (Apache-2.0), CC0 synthetic pharma and medical-device test fixtures, and zero-dependency scoring harness for evaluating AI agents against 21 CFR Part 11 human sign-off gates, cross-system traceability, multi-sponsor isolation, FDA CSA change sets, and EU GMP Annex 22 audit logging. Maintained by Seal (Opvia Ltd.); synthetic evaluation benchmark, not a ratified standard.
 
 <a id="talks--videos"></a>
 
