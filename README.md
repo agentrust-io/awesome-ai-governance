@@ -138,6 +138,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [GroundLens](https://github.com/groundlens-dev/groundlens) - Checks figures, dates and structured fields in AI answers against source records and produces signed evidence for offline review.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Framework for structural, type, and quality guarantees on LLM outputs. Guardrails Hub provides community validators.
 - [HaloGuard 2.0 by Astroware](https://huggingface.co/collections/astroware/haloguard-20) - Open-weight guard models (Apache 2.0) built on a 0.8B base model: English and 17-language output guards that score each token of a streamed reply, so an app can stop it once harm is confirmed, and an input guard.
+- [hushout](https://github.com/Nivethan1/hushout) - Local Claude Code plugin that redacts recognised secrets from tool output before the model reads them and blocks prompts that contain secrets or attach secret files like @.env; MIT, no network.
 - [Hyperion](https://github.com/Salesforce/hyperion) - Framework for evaluating and improving robustness of LLM-based agents against adversarial attacks.
 - [Lakera Guard](https://www.lakera.ai/) - Real-time API for detecting prompt injections, data leakage, toxic content, and other LLM security threats.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Input and output scanners covering toxicity, PII, prompt injection, invisible text, and code detection.
