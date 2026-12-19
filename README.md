@@ -92,11 +92,12 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [YBK (元冰可)](https://github.com/01men/ybkkasi) - MIT-licensed self-hosted control plane for MCP servers, skills, agents and AI apps: per-tool permission points rather than token-wide scope, a lifecycle state machine with gray deploys and dependency-aware impact preview, usage attributed per department × agent × skill, and an append-only audit log. Single process by default; multi-node HA is designed but not shipped.
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator that governs coding-agent repository changes: each task freezes the protected target SHA and runs in a dedicated branch/worktree behind typed task, validation, merge, and release-readiness boundaries; the merge queue owns risk-based review (low risk has no semantic reviewer, high risk two sequential reviewers on one frozen candidate) and stops as REVIEW_FINDINGS_EXHAUSTED instead of starting an unbounded review loop; runs retain declared receipt hashes and terminal manifests as receipt-backed repository changes. MIT, on npm as @yylo/cli; orchestrates Pi and Codex subagents.
 
+<a id="risk-analysis--safety-engineering"></a>
 ## Risk Analysis & Safety Engineering
 
 *Methods and tools for identifying, analyzing and managing hazards in AI agents and the systems they interact with, including risks that emerge from interactions between components.*
 
-- [WCGW Safety Suite](https://wcgw.world/) - Ontology-oriented machine safety reasoning for AI-enabled and conventional systems. Identifies system-level hazards and structures constraints, requirements, mitigations and evidence in a traceable knowledge model, with RDF export.
+- [WCGW Safety Suite](https://wcgw.world/) - WCGW Safety Suite is a free public beta for machine safety reasoning and safety-engineering workflows. It uses AI to propose system-level hazards, constraints, and safety requirements for human engineering review. AI outputs are proposals, not verified evidence; WCGW does not certify systems or establish regulatory compliance. Includes an MIT-licensed MCP proxy for agent integration: https://github.com/vwnb/wcgw-safety-suite-mcp.
 
 ## End-to-End Governance: Software and Hardware
 
