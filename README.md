@@ -278,6 +278,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents and MCP servers. Detects vulnerabilities in tool configurations, permissions, and data flows.
 - [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Apache-2.0 tool that runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell network policy from that evidence. Static analysis also flags hardcoded credentials and missing timeouts.
 - [whatileaked](https://github.com/selan-ai/whatileaked) - Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies.
+- [WebMCP Explorer by Corsen AI](https://github.com/CorsenAI/webmcp-explorer) - Apache-2.0 Chrome extension that reviews the WebMCP tools a website exposes to AI agents for prompt-injection indicators and risky schemas (a heuristic review, not a certification), with evidence, proposed fixes as templates that do not modify the page, SARIF export, and an optional local MCP bridge that requires approval by default before tool calls.
 
 <a id="fairness--bias-auditing"></a>
 
