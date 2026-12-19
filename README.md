@@ -290,8 +290,9 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 ## Standards & Specifications
 
 *Protocols, specifications and regulations that matter for governing agents and for making agents from different vendors work together.*
-- [AIREP (AI Runtime Evidence Protocol)](https://github.com/halvrenofviryel/ai-runtime-evidence-protocol) - Experimental, vendor-neutral runtime-evidence format for AI decisions, control delivery, execution, and observed effects, with signed/hash-linked artifacts and explicit missing or unevaluated states. Open specification; not a ratified standard.
 
+- [3D Governance Estate — Paper Two Architecture](https://github.com/3DFoundation/paper-two-architecture) - Self-published architectural specification (no public runnable implementation) for non-destructive runtime authority verification, live revocation, causal attribution, and pre-commitment boundary gating across autonomous systems.
+- [AIREP (AI Runtime Evidence Protocol)](https://github.com/halvrenofviryel/ai-runtime-evidence-protocol) - Experimental, vendor-neutral runtime-evidence format for AI decisions, control delivery, execution, and observed effects, with signed/hash-linked artifacts and explicit missing or unevaluated states. Open specification; not a ratified standard.
 - [AI Agent Trace Schema](https://github.com/Isaacruwa/ai-agent-trace-schema) - Open JSON Schema normalizing AI-agent runtime events (tool calls, human interventions, errors, deployment changes) into a common format for compliance evidence, with converters for OpenTelemetry and LangSmith exports.
 - [agent-evidence-vocabulary](https://github.com/probityai/agent-evidence-vocabulary) - Versioned CC0 vocabulary for adversarial-execution evidence claims, with crosswalk templates, governance rules, and validation tooling. Repository code and documentation are Apache-2.0.
 - [Agent Governance Vocabulary](https://github.com/NOSAI-Federation/agent-governance-vocabulary) - Vendor-neutral vocabulary of agent governance signal types with crosswalks that record how each mapped system's records correspond, including partial matches, false analogs and gaps. Apache-2.0.
