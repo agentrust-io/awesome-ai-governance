@@ -242,6 +242,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [punchtape](https://github.com/neurophant/punchtape) - External state machine for AI coding agents that runs the declared checks against the agent's work itself and records a checksummed finish in a local task journal only when all of them pass. The journal is within the agent's write reach, so a verdict nobody watched being earned is re-checked with `punchtape --verify`.
 - [Scalekit](https://www.scalekit.com/) - Agent integration platform that brokers per-user OAuth access to 600+ apps with scoped permissions, serves selected tools to each agent through virtual MCP servers, and records every agent tool call in an audit log (SIEM streaming on Enterprise). Commercial with a free tier.
 - [traceAI](https://github.com/future-agi/traceAI) - Open-source OpenTelemetry-native tracing for LLM and agent apps with 50+ framework integrations.
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source platform that records what agents do as traces and runs LLM-judge detectors, including a safety template, on sampled production runs, with grouped signals and alerts.
 - [Weights & Biases](https://wandb.ai/) - ML experiment tracking with LLM tracing, evaluation pipelines, and model monitoring.
 
 ## Security Testing
