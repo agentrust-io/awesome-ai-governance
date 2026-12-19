@@ -195,6 +195,8 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 
 ## Agent Action Records
 
+- **[SuiteMark (c2pa-mcp)](https://suitemark.dev)** - Open-source (MIT OR Apache-2.0) Rust CLI and JSON-RPC 2.0 MCP server for Cursor, Claude Code, Windsurf, and Gemini CLI that signs AI coding agent commits out-of-tree in efs/notes/c2pa with C2PA v2.x manifests and EU AI Act Art. 50(4) human-oversight thresholds. ([Spec](https://suitemark.org))
+
 *Formats and services that record what an agent actually did as signed receipts and public logs, which anyone can check later, offline if needed. The Agent Identity & Attestation section covers who the agent is; this one covers what it did.*
 
 - [Agent Action Capsule (AAC)](https://github.com/action-state-group/agent-action-capsule) - Open SCITT statement profile (IETF draft-mih-scitt-agent-action-capsule) for recording and verifying what an AI agent did: each action is sealed into a content-addressed, offline-verifiable capsule (JCS/RFC 8785) a third party can check without calling the operator. Apache-2.0; reference library, test vectors, and standard site at agentactioncapsule.org.
