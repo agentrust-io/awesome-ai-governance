@@ -101,6 +101,8 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 
 - [WCGW Safety Suite](https://wcgw.world/) - WCGW Safety Suite is a free public beta for machine safety reasoning and safety-engineering workflows. It uses AI to propose system-level hazards, constraints, and safety requirements for human engineering review. AI outputs are proposals, not verified evidence; WCGW does not certify systems or establish regulatory compliance. Includes an MIT-licensed MCP proxy for agent integration: https://github.com/vwnb/wcgw-safety-suite-mcp.
 
+- [AIActKit](https://github.com/mayleaf/aiactkit) - Open-source MIT CLI, GitHub Action, and MCP server (`dev.mayleaf/aiactkit`) for classifying AI systems under EU AI Act Article 50 and Korea AI Basic Act (effective Jan 2027) with risk-tier outputs and transparency disclosure templates.
+
 ## End-to-End Governance: Software and Hardware
 
 *Tools that pair software rules with evidence from the hardware. The rules, the logs and the agent's identity run inside a trusted execution environment (TEE), a protected area of the chip whose memory stays encrypted while it runs, and the chip signs a report of exactly what was loaded (an attestation). A privileged operator, a tampered runtime or a supply chain attack cannot forge that report. The result is a compliance record that anyone can check offline, without having to trust the company running the agent.*
