@@ -152,6 +152,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [LLM Guard](https://github.com/protectai/llm-guard) - Input and output scanners covering toxicity, PII, prompt injection, invisible text, and code detection.
 - [Meta Llama Guard](https://github.com/meta-llama/PurpleLlama) - Safety classifier models for filtering unsafe LLM inputs and outputs. Part of Meta's Purple Llama safety suite.
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Open-source toolkit for adding programmable guardrails to LLM-based conversational systems using Colang.
+- [phi-gate](https://github.com/jbisaccia-9/phi-gate) - PHI/PII redaction layer that must reach recall of at least 0.95 and precision of at least 0.90 on a synthetic labeled corpus before it may sit in front of an LLM.
 - [Rebuff](https://github.com/protectai/rebuff) - Prompt injection detection using multi-layer defense: heuristics, LLM analysis, and canary tokens.
 - [shim-cli](https://github.com/GetSHIM/shim-cli) - Local hooks for Claude Code, Codex, Copilot CLI and VS Code that detect secrets and personal data in agent traffic, mask them in Claude Code tool results before the model reads them, and keep a count-only session record.
 - [Sunglasses](https://github.com/sunglasses-dev/sunglasses) - Open-source local scanner that checks text and files for prompt injection, credential leaks and data exfiltration. Runs as a CLI, a Python API or an MCP server.
