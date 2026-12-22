@@ -132,6 +132,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa) - CNCF general-purpose policy engine. Decouples policy decisions from application logic using the Rego language. Widely deployed for Kubernetes and API authorization.
 - [Prismor](https://github.com/PrismorSec/prismor) - Apache-2.0 runtime that checks an AI coding agent's tool calls against a policy file before they run, with an MCP gateway and a local audit trail.
 - [SpiceDB](https://github.com/authzed/spicedb) - Google Zanzibar-inspired database for fine-grained, relationship-based authorization. Useful for cross-agent and multi-tenant permission modeling.
+- [trade-gate](https://github.com/jbisaccia-9/trade-gate) - Pre-execution policy checks for an automated trading agent: exclusion list, position and spend caps, and refusal when local and broker records disagree.
 
 ## LLM Safety & Guardrails
 
