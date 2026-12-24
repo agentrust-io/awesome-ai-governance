@@ -20,7 +20,6 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Agent Action Records](#agent-action-records)
 - [Observability & Monitoring](#observability--monitoring)
 - [Security Testing](#security-testing)
-- [Fairness & Bias Auditing](#fairness--bias-auditing)
 - [Standards & Specifications](#standards--specifications)
 - [Research Papers](#research-papers)
 - [Industry Reports & Guidance](#industry-reports--guidance)
@@ -282,7 +281,6 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Apache-2.0 local scanner for OpenClaw/ClawHub agent skills that flags prompt injection, credential reads, remote-exec installs and persistence before install, and records an integrity baseline to flag later changes.
 - [llm-redteam-banking-checklist](https://github.com/ErcinDedeoglu/llm-redteam-banking-checklist) - Apache-2.0 release gate for LLM red-team findings in banking: scores findings across nine harm categories (seven mapped to the OWASP LLM Top 10 2025), checks five go/no-go gates, and fails pytest or a GitHub Actions job when a gate is red. Sends no prompts and calls no model.
 - [mcp-evidence-validator](https://github.com/narko4u/mcp-evidence-validator) - Reference implementation of SHA-256 evidence chains for MCP agents: verifies declared tool contracts against observed runtime behavior (declared vs observed). Apache-2.0, OpenSSF Best Practices badge.
-- [McpStamp Check](https://github.com/theluckystrike/mcpstamp-check) - Read-only readiness checker for remote MCP servers. Checks Streamable HTTP protocol negotiation, tool annotations, and endpoint headers for Claude, ChatGPT, Gemini, and MCP Registry remote-endpoint readiness via a public MCP endpoint (`https://mcp.zovo.one/stamp/mcp`) and web checker.
 - [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) - Read-only MCP server and agent skills that report confirmed malware, known vulnerabilities, maintainer takeovers and install scripts for npm packages an AI agent is about to install, plus a PASS/WARN/FAIL verdict on dependency changes. It doesn't block installs itself; enforcement is up to the agent or CI workflow that consumes the verdict.
 - [PAARA Connector Audit Kit](https://github.com/vkktask/paara-connector-audit-kit) - Open-source method and MCP server that scores AI/MCP connectors from their public documentation on seven risk factors, returning a risk band with evidence.
 - [perm-gate](https://github.com/jbisaccia-9/perm-gate) - Offline test suite that runs the same five data-exfiltration attacks against prompt-only and credential-scoped access, using a simulated agent and synthetic data.
@@ -291,12 +289,6 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents and MCP servers. Detects vulnerabilities in tool configurations, permissions, and data flows.
 - [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Apache-2.0 tool that runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell network policy from that evidence. Static analysis also flags hardcoded credentials and missing timeouts.
 - [whatileaked](https://github.com/selan-ai/whatileaked) - Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies.
-
-## Fairness & Bias Auditing
-
-*Toolkits for checking AI decision systems for unfair bias and measuring whether a fix worked.*
-
-- [Fair Code](https://github.com/yakew7/Fair-Code) - Audits real-world-style AI decision systems (criminal justice, hiring, lending, insurance, welfare, hospital readmission, tenant screening) for algorithmic bias, pairing a biased baseline with a mitigated version and measured before/after fairness metrics.
 
 ## Standards & Specifications
 
