@@ -139,6 +139,8 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 
 <a id="llm-safety--guardrails"></a>
 
+- [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) - Free no-login RFC 9309 `robots.txt` and `/llms.txt` access-policy checker for 22 AI training and retrieval crawlers (`GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), with an open-source zero-dependency MIT Python CLI ([ai-crawler-robots-audit](https://github.com/Pocketaigc/ai-crawler-robots-audit)).
+
 ## LLM Safety & Guardrails
 
 *Filters that check what goes into and comes out of a language model (LLM): unsafe content, leaked personal data, and prompt injection, which is text written to hijack the model's instructions.*
