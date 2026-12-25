@@ -138,6 +138,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [trade-gate](https://github.com/jbisaccia-9/trade-gate) - Pre-execution policy checks for an automated trading agent: exclusion list, position and spend caps, and refusal when local and broker records disagree.
 
 <a id="llm-safety--guardrails"></a>
+- [eu-ai-act-art50-c2pa-inspector](https://github.com/toxicdreamsnederland/eu-ai-act-art50-c2pa-inspector) - Deterministic CLI & inspector checking websites and AI chat widgets for EU AI Act Article 50 disclosure compliance and C2PA provenance.
 
 ## LLM Safety & Guardrails
 
