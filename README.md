@@ -295,6 +295,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [PyRIT](https://github.com/Azure/PyRIT) - Microsoft's Python Risk Identification Toolkit for red-teaming generative AI systems with automated attack strategies.
 - [sentinel-scan-cli](https://github.com/Ventrova/sentinel-scan-cli) - Free, open-source CLI (and MCP server) that scans MCP manifests and LLM apps for tool poisoning, prompt injection, and rug-pulls, with OWASP LLM Top 10-mapped findings.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents and MCP servers. Detects vulnerabilities in tool configurations, permissions, and data flows.
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Automated security scanner for public MCP servers and agent skill repositories that checks for HTTP/SSRF risks, exposed credentials, and prompt injection.
 - [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Apache-2.0 tool that runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell network policy from that evidence. Static analysis also flags hardcoded credentials and missing timeouts.
 - [whatileaked](https://github.com/selan-ai/whatileaked) - Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies.
 
