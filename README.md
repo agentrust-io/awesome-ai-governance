@@ -136,6 +136,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Prismor](https://github.com/PrismorSec/prismor) - Apache-2.0 runtime that checks an AI coding agent's tool calls against a policy file before they run, with an MCP gateway and a local audit trail.
 - [SpiceDB](https://github.com/authzed/spicedb) - Google Zanzibar-inspired database for fine-grained, relationship-based authorization. Useful for cross-agent and multi-tenant permission modeling.
 - [trade-gate](https://github.com/jbisaccia-9/trade-gate) - Pre-execution policy checks for an automated trading agent: exclusion list, position and spend caps, and refusal when local and broker records disagree.
+- [eu-compliance-action](https://github.com/Liebreich-Software/eu-compliance-action) - MIT-licensed offline CI/CD compliance gate covering EU AI Act (Regulation 2024/1689) risk-tier & documentation checks alongside DORA/NIS2/GDPR with zero external egress.
 
 <a id="llm-safety--guardrails"></a>
 
