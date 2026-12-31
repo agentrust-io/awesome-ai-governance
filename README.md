@@ -398,6 +398,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Yople agent trace continuity exercise](https://yople.org/workflows/agent-trace-continuity) - A practice case for checking whether each reported agent completion can be traced back to the original task when a parent span is missing.
 - [Stop Authority Kit](https://github.com/mylessaulibio/stop-authority-kit) - MIT-licensed operator checklist, stop owner card, and drill log for naming who can halt an AI agent and how quickly. It is a planning aid, not a certification or a runtime control.
 - [Manifesto for Operator-Led Software Development](https://operatorled.org/) - CC BY 4.0 manifesto of thirteen principles for governing AI coding agents through bounded authority for each piece of work, evidence against agreed acceptance conditions, a human verdict on each result, and records that persist across sessions, agents and tools.
+- [AI Threads](https://aithreads.org/ai-laws-for-ai-agents) - Tracker of US state and federal AI laws and bills, with a page on laws that may apply to AI agents (disclosure, automated decisions), official sources, an RSS feed, open data, and a free API tier. Not legal advice.
 
 <a id="talks--videos"></a>
 
