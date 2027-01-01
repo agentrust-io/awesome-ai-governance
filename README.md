@@ -266,6 +266,7 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Jaeger](https://www.jaegertracing.io/) - Open-source distributed tracing for monitoring agent workflows and debugging latency across services.
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform with tracing, prompt management, evaluations, and cost tracking.
 - [LangSmith](https://smith.langchain.com/) - LangChain's platform for debugging, testing, evaluating, and monitoring LLM applications.
+- [LangWatch](https://github.com/langwatch/langwatch) - Open-source platform that records what agents do as traces, scores production runs with evaluators, and tests agents with simulated users before release. Apache-2.0 core; enterprise features need a commercial license.
 - [LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery) - MIT-licensed local Deno CLI that grades an agent's work samples on 18 behavior tests with a judge model you choose (Ollama needs no key). Unevidenced tests are reported NOT TESTED, no grade is issued below 67% evidence coverage after judge errors are excluded (normally 13 of 18), and failing tests get a fix section.
 - [MLflow](https://github.com/mlflow/mlflow) - Open-source ML lifecycle platform with experiment tracking, model registry, and LLM evaluation tools.
 - [NeoMundi](https://neomundi.io/) - Runtime measurement for AI systems and agents with provenance and evidence packs that reviewers can verify offline.
