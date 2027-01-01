@@ -402,6 +402,10 @@ AgenTrust is an independent open-source project. No company funds, owns or direc
 - [Manifesto for Operator-Led Software Development](https://operatorled.org/) - CC BY 4.0 manifesto of thirteen principles for governing AI coding agents through bounded authority for each piece of work, evidence against agreed acceptance conditions, a human verdict on each result, and records that persist across sessions, agents and tools.
 - [AI Threads](https://aithreads.org/ai-laws-for-ai-agents) - Tracker of US state and federal AI laws and bills, with a page on laws that may apply to AI agents (disclosure, automated decisions), official sources, an RSS feed, open data, and a free API tier. Not legal advice.
 
+- [AI Safety Foundations for Operators](https://hivibesllc.com/learn/ai-safety-foundations-for-operators) - A free course on AI agent inventories, external spending limits, prompt injection defenses, and recorded stop tests.
+- [Stop on Command](https://hivibesllc.com/learn/stop-on-command) - A short course on stopping an AI helper immediately, confirming that it stopped, and preparing to do so again.
+- [Vendor Risk Assessment for AI Agents](https://hivibesllc.com/learn/vendor-risk-assessment-for-ai-agents) - A free, no-code guide to assessing AI agent vendors on permissions, ownership, limits, and evidence that stops work.
+
 <a id="talks--videos"></a>
 
 ## Talks & Videos
